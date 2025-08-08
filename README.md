@@ -6,7 +6,7 @@ Nome: João Pedro Lima de Andrade
 Matricula: 885317
 
 ## Tela de inspeção com navegador
-![alt text](<images/Screenshot 2025-08-08 112158.png>)
+![alt text](<images/Print youtube site.png>)
 `<Coloque aqui o print da tela de inspeção do seu navegador>`
 
 ## Tela de projeto no Replit
