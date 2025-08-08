@@ -2,7 +2,7 @@
 
 ## Informações Gerais
 
-Nome: João Pedro Lima de Andrade
+Nome: João Pedro Lima de Andrade<br>
 Matricula: 885317
 
 ## Tela de inspeção com navegador
